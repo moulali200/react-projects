@@ -24,7 +24,7 @@ const Card = ({name,image,type,price,id}) => {
         </div>
     </div>
     <button className='h-10 my-2 active:scale-90 transition-all duration-150 text-white w-full bg-green-500 rounded hover:bg-green-300 cursor-pointer'
-    onClick={()=>dispatch(addItem({name,image,type,price,id}))}>Add To Dish</button>
+    onClick={()=>dispatch(addItem({name,image,type,price,id}))}>Add To Cart</button>
     </div>
   )
 }
